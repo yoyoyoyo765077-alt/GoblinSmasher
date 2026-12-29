@@ -1,0 +1,48 @@
+The goal of this project is to have a working text based rpg system which allows you to play a game, and demonstrates my understanding of data structures in c++
+
+
+Current Progress: 
+Game Manager runs combat for player and enemy class 
+Player holds inventory from linked list class storing items
+Items all derive from an item class 
+Enemies use Enemy class
+
+Goals for V.1 []
+-Room System contains all information for each room which Game Manager uses[]
+    -Room Variety[]
+        -puzzles[]
+            -design puzzles[]
+        -combat[]
+            -set up basic system loop[x]
+            -[]Varied attacks requiring different responses 
+                -[]Regular attack 
+                -[Heavy attack] want to dodge
+        -boss []
+    -Room progression to make a full game []
+-Player has more options during combat []
+    -Dodge []
+    -Magic Item []
+        -[]Heal
+        -[]Buff self 
+    -Weapon [x]
+-Bug Fixes
+    -Item memory leak [x]
+
+
+
+
+What my game needs to be a playable V.1:
+I want the player to work through 1-3 rooms of puzzles, loot, and enemies, before facing a boss
+Components needed: 
+-Player [x]
+    - Inventory System [x]
+    - Interaction with level []
+-Rooms []
+    -Way to store rooms and present them in an order []
+    -Way to progress to the next and potentially go back []
+-Enemies []
+    -A couple enemies derived from an enemy class
+-Combat System []
+    -Probably turn based state control []
+-Loot []
+    -Item class with weapons and magic items []
